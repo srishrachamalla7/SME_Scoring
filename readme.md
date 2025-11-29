@@ -14,7 +14,7 @@ I implemented a two-tier architecture to balance **strict numerical precision** 
     *   *The Trade-off:* While Regex is "hard" and rigid, it is the only way to guarantee that "5 years" gets exactly 8 points and "10 years" gets 15 points without hallucination.
 
 ### Tier 2: Semantic Analysis Prototype (Advanced)
-*   **Technology:** `sentence-transformers` (all-MiniLM-L6-v2), PyTorch.
+*   **Technology:** `sentence-transformers` (all-MiniLM-L6-v2).
 *   **Purpose:** Detects barrier *meaning* rather than just keywords.
 *   **The "Century" vs. "10 Years" Problem:**
     *   A pure Semantic model is powerful because it understands that "A Century" and "100 Years" are the same thing (which Regex would miss).
